@@ -1,0 +1,17 @@
+
+{
+  "name": "Fuzlop Tailored Resume",
+  "short_name": "Fuzlop",
+  "description": "Tailor your resume with real-time industry insights.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135673.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
